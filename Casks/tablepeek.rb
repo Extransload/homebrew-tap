@@ -1,8 +1,8 @@
 # Written by scripts/homebrew-cask.mjs in https://github.com/Extransload/TablePeek on each
 # stable release; edits here are replaced by the next one.
 cask "tablepeek" do
-  version "0.20.0"
-  sha256 "d5dc751191892cc1364b4ece0ef503b2099071f803574eaff9182185c8913922"
+  version "0.21.0"
+  sha256 "0f290860d06d2b3c5de1f4fd44d4009c1ba5bbf84a54197c1446be70bb3cb09d"
 
   url "https://github.com/Extransload/TablePeek/releases/download/v#{version}/TablePeek-v#{version}-aarch64-apple-darwin.dmg"
   name "TablePeek"

@@ -1,8 +1,8 @@
 # Written by scripts/homebrew-cask.mjs in https://github.com/Extransload/NotePane on each
 # stable release; edits here are replaced by the next one.
 cask "notepane" do
-  version "0.10.0"
-  sha256 "d300eb6f0d745a79191802a78c5160dd5c020a29cf9c0a07805535ad8add6ff7"
+  version "0.11.0"
+  sha256 "6999380da89a8d1cad277a9e07e5fe203b3288ad22cf95bd1f1da3474b773470"
 
   url "https://github.com/Extransload/NotePane/releases/download/v#{version}/NotePane-#{version}-arm64.dmg"
   name "NotePane"
